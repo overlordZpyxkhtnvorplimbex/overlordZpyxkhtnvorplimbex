@@ -1,7 +1,7 @@
 <h1 align="center">привет</h1>
 
 <p align="center">
-  <b>Евгений Франски</b> · Software Engineering Student
+  <b>Eugeniy Franski</b> · Software Engineering Student
 </p>
 
 <p align="center">
