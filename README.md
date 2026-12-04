@@ -53,7 +53,7 @@
   <a href="https://github.com/overlordZpyxkhtnvorplimbex">
     <img src="https://img.shields.io/badge/GitHub-overlordZpyxkhtnvorplimbex-b39ddb?logo=github&logoColor=ffffff&labelColor=455a64&color=b39ddb" alt="GitHub профиль"/>
   </a>
-  <a href="https://listenbrainz.org/user/overlordZpyxhktnvoprlimbex">
+  <a href="https://listenbrainz.org/user/overlordzxyba">
     <img src="https://img.shields.io/badge/ListenBrainz-scrobbing-b39ddb?labelColor=455a64&color=b39ddb" alt="ListenBrainz"/>
   </a>
 </p>
