@@ -1,0 +1,40 @@
+name: Update Now Playing
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch now playing from ListenBrainz
+        id: nowplaying
+        env:
+          LB_USER: ${{ secrets.LB_USER }}
+        run: |
+          RESPONSE=$(curl -s "https://api.listenbrainz.org/1/user/${LB_USER}/playing-now")
+          echo "$RESPONSE"
+          python3 .github/workflows/fetch_nowplaying.py "$RESPONSE" >> "$GITHUB_OUTPUT"
+
+      - name: Update README badge
+        if: steps.nowplaying.outputs.track != ''
+        env:
+          TRACK: ${{ steps.nowplaying.outputs.track }}
+        run: python3 .github/workflows/update_badge.py
+
+      - name: Commit and push
+        if: steps.nowplaying.outputs.track != ''
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          if git diff --cached --quiet; then
+            echo "no changes to commit"
+          else
+            git commit -m "chore: update now playing from ListenBrainz"
+            git push
+          fi
