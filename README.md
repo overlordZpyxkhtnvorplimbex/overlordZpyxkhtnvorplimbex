@@ -28,7 +28,7 @@
 
 <p align="center">
   <!-- NOWPLAYING_START -->
-  <img src="https://img.shields.io/badge/сейчас_слушаю-Cupsize%20%E2%80%94%20%D0%93%D0%B8%D0%B4%D1%80%D0%BE%D0%BF%D0%BE%D0%BD-b39ddb?labelColor=455a64&color=b39ddb" alt="Сейчас слушаю"/>
+  <img src="https://img.shields.io/badge/сейчас_слушаю-Murda%20Killa%2C%20SOLOMON%20GRUNDY%20%E2%80%94%20WHISPERS%20IN%20THE%20DARK-b39ddb?labelColor=455a64&color=b39ddb" alt="Сейчас слушаю"/>
   <!-- NOWPLAYING_END -->
 </p>
 
